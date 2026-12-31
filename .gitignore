@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!index.html
+!config.js
+!nube.js
+!sw.js
+!manifest.webmanifest
+!icono-192.png
+!icono-512.png
